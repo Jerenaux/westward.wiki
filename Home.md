@@ -1,1 +1,9 @@
-Welcome to the westward wiki!
+Welcome to the westward wiki! Here you should eventually find all the information you need to:
+- Understand the code base and eventually contribute to it
+- Understand the gameplay of the game and current and future features
+
+If you don't find some information that you need, please submit an [issue](https://github.com/Jerenaux/westward/issues), it's more than welcome!
+
+## General
+
+[Structure of the codebase](https://github.com/Jerenaux/westward/wiki/Structure-of-the-codebase)
