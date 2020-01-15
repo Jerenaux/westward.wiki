@@ -1,4 +1,4 @@
-
+![](https://raw.githubusercontent.com/Jerenaux/westward/master/assets/wiki/Codebase%20structure.png)
 
 This figure indicates the most important files and methods to be aware of in order to start navigating the code. More details below.
 
@@ -6,7 +6,7 @@ This figure indicates the most important files and methods to be aware of in ord
 
 **index.html** is the entry point for the players. This page loads the client code bundled in `dist/client.js`, and creates the space where the game canvas will be located. 
 
-*client/main.js** is where the Phaser `game` object is configured and created. As part of that configuration, 3 Phaser `scenes` are created: `Boot`, `UI` and `Engine` (see below).
+**client/main.js** is where the Phaser `game` object is configured and created. As part of that configuration, 3 Phaser `scenes` are created: `Boot`, `UI` and `Engine` (see below).
 
 **client/Boot.js** defines the Boot scene. This scene displays the title screen while receiving some boot parameters from the server. When everything is ready, the "play" and "tutorial" buttons are displayed and the `UI` scene is launched.
 
