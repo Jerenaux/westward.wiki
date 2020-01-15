@@ -1,4 +1,4 @@
-Welcome to the westward wiki! Here you should eventually find all the information you need to:
+Welcome to the Westward wiki! Here you should eventually find all the information you need to:
 - Understand the code base and eventually contribute to it
 - Understand the gameplay of the game and current and future features
 
