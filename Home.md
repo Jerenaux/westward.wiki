@@ -7,4 +7,5 @@ If you don't find some information that you need, please submit an [issue](https
 ## General
 
 [Structure of the codebase](https://github.com/Jerenaux/westward/wiki/Structure-of-the-codebase)
+
 [Config files](https://github.com/Jerenaux/westward/wiki/Config-files)
