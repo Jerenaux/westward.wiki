@@ -11,3 +11,5 @@ If you don't find some information that you need, please submit an [issue](https
 [Config files](https://github.com/Jerenaux/westward/wiki/Config-files)
 
 [Temporal dynamics](https://github.com/Jerenaux/westward/wiki/Temporal-dynamics)
+
+[Movement system](https://github.com/Jerenaux/westward/wiki/Movement-system)
