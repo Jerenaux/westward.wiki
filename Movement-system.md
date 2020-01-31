@@ -10,7 +10,7 @@ The server doesn't send regular position updates about the players, it only comm
 
 The sections below describe in more detail the steps  that take place when moving.
 
-For a discussion about a possible keyboard-controlled movement system, see [this issue](https://github.com/Jerenaux/westward/issues/16)
+For a discussion about a possible keyboard-controlled movement system, see [this issue](https://github.com/Jerenaux/westward/issues/16).
 
 ## Client
 
